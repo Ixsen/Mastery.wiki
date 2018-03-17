@@ -1,4 +1,4 @@
-BaseSkills Groups:
+Skills:
 * Mining
     * Mining speed
     * Fortune like effect
@@ -25,11 +25,11 @@ BaseSkills Groups:
     * Bonus walking speed
     * Bonus running speed
     * Bonus swimming speed
+    * Higher jumps
 
 (maybe Cartography, Scavanging, Redstoner, Fishing)
-Skills can be mastered (reaching a level)
 
-After Mastering Skill Groups can specialise by combining or alone:
+Skills can be mastered by reaching a level. After mastering a skill, one can specialize by combining skills or specializing single skills:
 * Combat + Alchemie = Magic
     * Offensive and defensive magic (poison + healing)
     * ...
@@ -40,7 +40,7 @@ After Mastering Skill Groups can specialise by combining or alone:
 * Survival+Atheletics = ???
     * Less hunger consumption when running/jumping/swimming etc
     * Chance of surviving death by drowing/suffocating/hunger
-* Crafting+Combat = Smithing
+* Crafting+Combat or Crafting+Mining = Smithing
     * Can now craft weapons and armor
     * Better weapons and armor with higher levels
     * Better repairs
@@ -55,15 +55,49 @@ After Mastering Skill Groups can specialise by combining or alone:
     * More ore crops
 
 Specialising single skill:
-Combat:
-* proficiency in offense (dual weild + light armor), defense(shield + heavy) or mix (no dual wielding no shield)
-* Offense
-    * light armor bonus
-    * dual wielding lets you use two weapons (same type) at the same time
-    * Using a shield slows you down
-* Defense
-    * Heavy Armor slow reducing
-    * Shield gives protection when not blocking too and doesnt slow
-* Mixed
-    * Provides bonus for heavy and light armor, 
-    * Using a shield slows you down
+* Combat:
+    * proficiency in offense (dual weild + light armor), defense(shield + heavy) or mix (no dual wielding no shield)
+    * Offense
+        * light armor bonus
+        * dual wielding lets you use two weapons (same type) at the same time
+        * Using a shield slows you down
+    * Defense
+        * Heavy Armor slow reducing
+        * Shield gives protection when not blocking too and doesnt slow
+    * Mixed
+        * Provides bonus for heavy and light armor, 
+        * Using a shield slows you down
+* Mining:
+    * Better tool durability
+    * Smelling ores 
+        * radius increases with levels
+    * Higher tool range
+
+* Alchemy
+    * Doesnt exist, only with combining
+
+* Farming
+    * + 1 seed and crop to all harvests except ore seeds
+    * Can harvest trees with one block
+    * Can create crops of many materials (bones, strings, wool etc)
+
+* Husbandry
+    * Can now store animals in anispheres
+    * Can tame zombies with raw animal meat
+    * Animal offspring twin chance increases
+
+* Survival
+    * Pressing jump when hitting the ground makes you roll, reducing fall damage
+        * Higher levels reduce the falling damage even further
+    * Eating seeds as a pasttime activity and to not die
+    * Can smell animals 
+    * Can eat raw food without debuffs
+
+* Crafting
+    * Double autocrafting speed when not moving
+    * Something else?
+
+*Atheletics
+    * Massive increases in climbing ladders
+    * Swimming starts as fast as base walking speed
+    * Step assists
