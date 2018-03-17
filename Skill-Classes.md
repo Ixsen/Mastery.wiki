@@ -13,7 +13,7 @@ BaseSkills Groups:
     * Bonus Seeds chance
 * Husbandry
     * Easier Taming
-    * Bonus meat chance when harvesting animals
+    * Bonus drop chance when harvesting animals
     * Reduce time for fertilizing animals
 * Survival
     * Reduced negative effect time
