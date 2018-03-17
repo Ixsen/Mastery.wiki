@@ -41,8 +41,8 @@ Skills can be mastered by reaching a level. After mastering a skill, one can spe
     * Less hunger consumption when running/jumping/swimming etc
     * Chance of surviving death by drowing/suffocating/hunger
 * Crafting+Combat or Crafting+Mining = Smithing
-    * Can now craft weapons and armor
-    * Better weapons and armor with higher levels
+    * Can now craft weapons, tools and armor
+    * Better weapons, tools and armor with higher levels
     * Better repairs
     * Can repair anvils, 1 iron (block?) repairs one damage
 * Smithing+Farming= Ecocrafting
@@ -55,18 +55,19 @@ Skills can be mastered by reaching a level. After mastering a skill, one can spe
     * More ore crops
 
 Specialising single skill:
-* Combat:
+* Combat: (Armor maybe: Light/Heavy -> Leather/Wood, Iron/Chain, Diamond/Carbonate?)
     * proficiency in offense (dual weild + light armor), defense(shield + heavy) or mix (no dual wielding no shield)
     * Offense
         * light armor bonus
         * dual wielding lets you use two weapons (same type) at the same time
         * Using a shield slows you down
     * Defense
-        * Heavy Armor slow reducing
+        * Heavy Armor doesn't slow you anymore
         * Shield gives protection when not blocking too and doesnt slow
     * Mixed
         * Provides bonus for heavy and light armor, 
         * Using a shield slows you down
+
 * Mining:
     * Better tool durability
     * Smelling ores 
