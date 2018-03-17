@@ -98,7 +98,7 @@ Specialising single skill:
     * Double autocrafting speed when not moving
     * Something else?
 
-*Atheletics
+* Atheletics
     * Massive increases in climbing ladders
     * Swimming starts as fast as base walking speed
     * Step assists
