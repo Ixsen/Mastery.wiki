@@ -26,6 +26,7 @@ BaseSkills Groups:
     * Bonus running speed
     * Bonus swimming speed
 
+(maybe Cartography, Scavanging, Redstoner, Fishing)
 Skills can be mastered (reaching a level)
 
 After Mastering Skill Groups can specialise by combining or alone:
@@ -34,11 +35,14 @@ After Mastering Skill Groups can specialise by combining or alone:
     * ...
 * Husbandry+Alchemie = Summoning
     * Can summon animals to help fighting (cows etc too)
+    * Better animals
+    * Summons can level 
 * Survival+Atheletics = ???
     * Less hunger consumption when running/jumping/swimming etc
     * Chance of surviving death by drowing/suffocating/hunger
 * Crafting+Combat = Smithing
     * Can now craft weapons and armor
+    * Better weapons and armor with higher levels
     * Better repairs
     * Can repair anvils, 1 iron (block?) repairs one damage
 * Smithing+Farming= Ecocrafting
@@ -47,6 +51,8 @@ After Mastering Skill Groups can specialise by combining or alone:
         * Ore crops take a lot of time to grow
         * Ore crops drop 0-1 seeds
         * Ore seeds have a limit of how many can be planted
+    * Better ore seed chance when harvesting ore crop
+    * More ore crops
 
 Specialising single skill:
 Combat:
