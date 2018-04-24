@@ -3,6 +3,7 @@ Skills:
     * Mining speed
     * Fortune like effect
 * Combat
+    * Fistpunch Damage!
     * Bonus Damage
     * Bonus Defense 
 * Alchemy
