@@ -1,10 +1,10 @@
 | Masteries | ExperienceHandler | EffectsHandler |
 |-----------|-------------------|----------------|
-| Alchemy   |                   |                |
-| Athletics |                   |                |
-| Combat    |                   |                |
-| Crafting  |                   |                |
-| Farming   |                   |                |
+| Alchemy   | Joshua |                |
+| Athletics | |                |
+| Combat    | Enis |                |
+| Crafting  | Arne |                |
+| Farming   | |                |
 | Husbandry |                   |                |
 | Mining    |                   |                |
 | Survival  |                   |                |
