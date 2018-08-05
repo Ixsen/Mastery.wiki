@@ -1,14 +1,19 @@
 Skills:
-* Mining
-    * Mining speed
-    * Fortune like effect
+* Alchemy
+    * Faster potion crafting
+    * Better potion effects
+* Athletics
+    * Bonus walking speed
+    * Bonus running speed
+    * Bonus swimming speed
+    * Higher jumps
 * Combat
     * Fistpunch Damage!
     * Bonus Damage
     * Bonus Defense 
-* Alchemy
-    * Faster potion crafting
-    * Better potion effects
+* Crafting
+    * Inventory autocrafting with double result chance
+    * Crafting speed for inventory autocrafting
 * Farming
     * Bonus Crops chance
     * Bonus Seeds chance
@@ -16,17 +21,13 @@ Skills:
     * Easier Taming
     * Bonus drop chance when harvesting animals
     * Reduce time for fertilizing animals
+* Mining
+    * Mining speed
+    * Fortune like effect
 * Survival
     * Reduced negative effect time
     * More nourishment through food
-* Crafting
-    * Inventory autocrafting with double result chance
-    * Crafting speed for inventory autocrafting
-* Athletics
-    * Bonus walking speed
-    * Bonus running speed
-    * Bonus swimming speed
-    * Higher jumps
+
 
 (maybe Cartography, Scavanging, Redstoner, Fishing)
 
