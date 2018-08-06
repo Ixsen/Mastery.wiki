@@ -1,4 +1,4 @@
-# Alchgemy - User Guide
+# Alchemy - User Guide
 
 Alchemy is the most rewarding feature in Minecraft. That is the reason that the exp gain is not as fast as the other masteries.
 
@@ -9,4 +9,3 @@ It is quite easy. Get a brewing stand and start to brew some potions. Keep in mi
 ### Tagging System
 
 After a potion is brewed and taken out of the alchemy stand the potion is marked with the user name that took the potion. That user also gets the exp. Therefore, make sure to take out the potion out of the alchemy stand after brewing them.
-
