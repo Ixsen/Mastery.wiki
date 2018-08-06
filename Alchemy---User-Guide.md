@@ -1,4 +1,4 @@
-# Alchemy - User Guide
+### Introduction
 
 Alchemy is the most rewarding feature in Minecraft. That is the reason that the exp gain is not as fast as the other masteries.
 
