@@ -6,4 +6,4 @@ Welcome to the Mastery wiki!
 
 
 ### For Developers:
-Format: 
+Format (Eclipse): 
