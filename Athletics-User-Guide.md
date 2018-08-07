@@ -5,9 +5,9 @@ Athletics is concerning about physical activities.
 ### Gaining Experience
 
 You earn exp by
-* (NOT) Moving - log gain
-* (NOT) Running - average gain
+* TODO Moving - log gain
+* TODO  Running - average gain
 * Jumping - average gain
-* (NOT) Swimming - average gain
-* (NOT) Diving - high gain
+* TODO  Swimming - average gain
+* TODO  Diving - high gain
 * (Flying)?
