@@ -2,7 +2,7 @@ Welcome to the Mastery wiki!
 
 ### User Guides:
 
-* [Alchemy](https://github.com/Ixsen/Mastery/wiki/Alchemy---User-Guide)
+* [Alchemy](https://github.com/Ixsen/Mastery/wiki/Alchemy-User-Guide)
 
 
 ### For Developers:
